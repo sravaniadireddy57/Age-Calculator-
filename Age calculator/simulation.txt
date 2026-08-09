@@ -1,0 +1,32 @@
+========================================
+          AGE CALCULATOR
+========================================
+
+Simulation 1:
+
+Enter your date of birth (DD-MM-YYYY): 01-01-2000
+
+Output:
+Your age is: 26 years, 7 months, 8 days
+
+
+Simulation 2:
+
+Enter your date of birth (DD-MM-YYYY): 15-08-2005
+
+Output:
+Your age is: 20 years, 11 months, 25 days
+
+
+Simulation 3:
+
+Enter your date of birth (DD-MM-YYYY): 09-08-2005
+
+Output:
+Your age is: 21 years, 0 months, 0 days
+              TESTING
+Command:
+python test_age_calculator.py
+
+Output:
+All test cases passed successfully!
